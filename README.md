@@ -1,4 +1,5 @@
-📘 MediBuddy Insurance EDA & Prediction Project
+📘 *MediBuddy Insurance EDA & Prediction Project*
+
 📌 Project Type
 
 Exploratory Data Analysis (EDA) + Machine Learning (Regression)
@@ -149,15 +150,15 @@ Number of dependents
 
 Key Insights from Model Training
 
-Random Forest significantly outperformed Linear Regression, indicating the presence of non-linear relationships.
+- Random Forest significantly outperformed Linear Regression, indicating the presence of non-linear relationships.
 
-Smoking status emerged as the strongest predictor of insurance charges.
+- Smoking status emerged as the strongest predictor of insurance charges.
 
-BMI and age were among the top predictors, confirming the impact of health factors.
+- BMI and age were among the top predictors, confirming the impact of health factors.
 
-Cross-validation confirmed that the model generalizes well and is not overfitting.
+- Cross-validation confirmed that the model generalizes well and is not overfitting.
 
-Hyperparameter tuning improved overall model performance.
+- Hyperparameter tuning improved overall model performance.
 
 🧠 Conclusion
 
